@@ -44,7 +44,7 @@
     "playwright": "1.65.0",
     "preact": "10.29.8",
     "recharts": "3.10.1",
-    "sharp": "0.35.5",
+    "sharp": "0.35.6",
     "tailwindcss": "4.3.5",
     "typescript": "6.0.3",
     "vanilla-cookieconsent": "3.3.0"
