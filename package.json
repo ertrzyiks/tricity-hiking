@@ -42,7 +42,7 @@
     "maplibre-gl": "6.20.0",
     "nanostores": "1.5.5",
     "playwright": "1.65.2",
-    "preact": "10.29.8",
+    "preact": "11.2.0",
     "recharts": "3.11.3",
     "sharp": "0.35.6",
     "tailwindcss": "4.3.5",
