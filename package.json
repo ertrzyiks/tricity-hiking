@@ -53,7 +53,7 @@
     "@playwright/test": "1.65.2",
     "@tmcw/togeojson": "7.1.4",
     "@xmldom/xmldom": "0.9.12",
-    "checkly": "8.23.2",
+    "checkly": "10.6.0",
     "concurrently": "10.1.0",
     "husky": "9.1.7",
     "lint-staged": "17.6.3",
