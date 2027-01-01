@@ -57,7 +57,7 @@
     "concurrently": "10.1.0",
     "husky": "9.1.7",
     "lint-staged": "17.6.3",
-    "prettier": "3.9.10",
+    "prettier": "3.10.1",
     "prettier-plugin-astro": "0.14.1",
     "puppeteer": "25.19.0",
     "vitest": "4.1.12"
